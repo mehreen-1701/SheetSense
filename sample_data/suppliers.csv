@@ -1,0 +1,12 @@
+supplier_id,company_name,contact_email,phone,category,notes,legacy_code
+SUP001,  Acme Corporation  ,john@acme.com,555-0101,Office Supplies,Preferred vendor; fast delivery,
+SUP002,GLOBAL SUPPLIES LTD,info@globalsupplies.com,555-0102,office supplies,Contact: sales team,
+SUP003,global supplies limited,info@globalsupplies.com,555-0102,Office Supplies,Contact - sales team,
+SUP004,TechParts Inc,,555-010-3000,Electronics,Net-30 terms,
+SUP005,techparts inc,support@techparts.com,555-0103,electronics,Net 30  terms,
+SUP006,  Acme Corporation  ,john@acme.com,555-0101,Office Supplies,Preferred vendor; fast delivery,
+SUP007,Fresh Foods Co,,555-0104,Food & Beverage,,
+SUP008,fresh foods co,orders@freshfoods.com,555-0104,food & beverage,Weekly  delivery,
+SUP009,Metro Logistics,,,Logistics,,
+SUP010,Northwind Traders,northwind@example.com,555-0110,Office Supplies,Reliable partner,
+SUP011,Northwind Trader,northwind@example.com,555-0110,office supplies,Reliable  partner,

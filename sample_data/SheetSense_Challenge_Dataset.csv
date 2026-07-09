@@ -1,0 +1,16 @@
+Product ID,Product Name,SKU,Supplier,Category,Stock,Reorder Level,Unit Price,Warehouse,Manager Email
+1001,USB Cable,USB-001,TechSupply Ltd,Accessories,120,50,4.99,A1,alice@company.com
+1001,USB Cable,USB-001,TechSupply Ltd,Accessories,120,50,4.99,A1,alice@company.com
+1002, usb cable ,USB-001A,TECHSUPPLY LTD,Accessories,118,50,4.99,A1,ALICE@COMPANY.COM
+1003,Wireless Mouse,MSE-204,OfficePro,Peripherals,,20,18.5,B2,bob@company.com
+1004,wireless mouse,MSE-205,Office Pro,Peripherals,14,20,18.5,B2,bob@company.com
+1005,Keyboard,KEY-310,OfficePro,Peripherals,42,20,24.99,B2,bob@company.com
+1006,Keybord,KEY-311,OfficePro,Peripherals,40,20,24.99,B2,bob@company.com
+1007,Laptop Stand,STD-110,Tech Supply Ltd,Accessories,8,15,29.99,A1,alice@company.com
+1008,HDMI Cable ,HDMI-050, TechSupply Ltd ,Accessories,200,50,7.99,A1,alice@company.com
+1009,Monitor,MON-700,DisplayWorld,Displays,12,10,149.99,C1,charlie@company.com
+1010,monitor,MON-701,Display World,Displays,12,10,149.99,C1,charlie@company.com
+1011,Desk Chair,CHR-900,Furniture Hub,Furniture,5,8,89.99,,dana@company.com
+1012,Desk Chair,CHR-900A,Furniture Hub,Furniture,5,8,89.99,D1,
+1013,Office Desk,DSK-100,Furniture Hub,Furniture,-2,5,199.99,D2,dana@company.com
+1014,Printer,PRN-120,OfficePro,Peripherals,0,3,120.0,B1,print@company.com
