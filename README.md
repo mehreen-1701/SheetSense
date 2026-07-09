@@ -1,5 +1,7 @@
 # SheetSense
 
+🌐 **Live Demo:** https://sheetsense-5bwfxladfmtqy59mqfss7u.streamlit.app
+
 SheetSense is a lightweight internal operations tool for small and medium-sized businesses. Upload a CSV spreadsheet and instantly analyze data quality issues in inventory, supplier, customer, employee, or other business records.
 
 ## Screenshots
