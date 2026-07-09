@@ -2,6 +2,29 @@
 
 SheetSense is a lightweight internal operations tool for small and medium-sized businesses. Upload a CSV spreadsheet and instantly analyze data quality issues in inventory, supplier, customer, employee, or other business records.
 
+## Screenshots
+
+### Homepage
+Upload a CSV dataset and preview the file before analysis.
+<img width="1654" height="790" alt="image" src="https://github.com/user-attachments/assets/6a0ccffc-4bd2-4d6e-b05c-e4f615bb29a5" />
+
+### Overview
+Displays the overall data quality score, key metrics, and quality breakdown.
+<img width="1712" height="826" alt="image" src="https://github.com/user-attachments/assets/69257404-5eba-4233-b1de-6b2775238f87" />
+
+### Audit Report
+Shows missing values, duplicates, formatting issues, validation results, and similar records.
+<img width="1553" height="722" alt="image" src="https://github.com/user-attachments/assets/030156e2-ec0f-42fa-9ac9-23e7c9c32989" />
+
+### Cleaning
+Summarises the automatic cleaning process and previews the cleaned dataset before export.
+<img width="1464" height="907" alt="image" src="https://github.com/user-attachments/assets/b6d0aa9c-c667-498e-bfbd-2d9ba894d9a9" />
+
+### Export
+Download the cleaned dataset and detailed change report.
+<img width="1479" height="344" alt="image" src="https://github.com/user-attachments/assets/fa386d71-7b0b-4861-beef-6bc95b2cc199" />
+
+
 ## Features
 
 - **CSV upload and preview** — Inspect your data before taking action.
